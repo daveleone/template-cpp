@@ -1,0 +1,17 @@
+{
+    "name": "my-project",
+    "build": {
+        "dockerfile": "Dockerfile"
+    },
+    "customizations": {
+        "vscode": {
+            "extensions": [],
+            "settings": {
+                "cmake.buildDirectory": "${workspaceFolder}/build",
+                "C_Cpp.default.cppStandard": "c++23"
+            }
+        }
+    },
+    "workspaceMount": "source=${localWorkspaceFolder},target=/app,type=bind",
+    "workspaceFolder": "/app"
+}
